@@ -57,7 +57,7 @@ Nine faults are simulated in the lab, ordered from easy to hard. Each one is rep
 | 3 | [Port shut down](kb/port-shut-down.md) | Easy | link status, `shutdown` | Done |
 | 4 | [Printer not reachable](kb/printer-not-reachable.md) | Medium | wrong IP address, `ping` | Done |
 | 5 | [PC in the wrong VLAN](kb/pc-in-wrong-vlan.md) | Medium | VLANs, access ports | Done |
-| 6 | WLAN does not connect | Medium | Wi-Fi password, access point | Planned |
+| 6 | [WLAN does not connect](kb/wlan-does-not-connect.md) | Medium | Wi-Fi password, access point | Done |
 | 7 | No DHCP in one VLAN | Hard | DHCP relay, router | Planned |
 | 8 | Wrong default gateway | Hard | gateway, different networks | Planned |
 | 9 | Trunk port misconfigured | Hard | trunk, 802.1Q | Planned |
