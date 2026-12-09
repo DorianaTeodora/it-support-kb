@@ -55,7 +55,7 @@ Nine faults are simulated in the lab, ordered from easy to hard. Each one is rep
 | 1 | [No IP address from the DHCP server](kb/no-internet-dhcp.md) | Easy | `ipconfig`, DHCP | Done |
 | 2 | [Names are not resolved (DNS)](kb/no-internet-dns.md) | Easy | `nslookup`, DNS | Done |
 | 3 | [Port shut down](kb/port-shut-down.md) | Easy | link status, `shutdown` | Done |
-| 4 | Printer not reachable | Medium | wrong IP address, `ping` | Planned |
+| 4 | [Printer not reachable](kb/printer-not-reachable.md) | Medium | wrong IP address, `ping` | Done |
 | 5 | PC in the wrong VLAN | Medium | VLANs, access ports | Planned |
 | 6 | WLAN does not connect | Medium | Wi-Fi password, access point | Planned |
 | 7 | No DHCP in one VLAN | Hard | DHCP relay, router | Planned |
