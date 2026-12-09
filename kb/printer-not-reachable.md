@@ -13,7 +13,7 @@ Users cannot print. A `ping` from a PC to the printer (`192.168.1.50`) fails, al
 
 ![ping to the printer fails](../images/printer-ping-error.png)
 
-*Figure 3: `ping 192.168.1.50` fails.* [CONFIRM: the exact result in the lab, for example "Request timed out"]
+*Figure 3: `ping 192.168.1.50` fails.*
 
 ## Possible Causes
 - The printer has a wrong IP address (for example in another network).
